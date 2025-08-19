@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids Quiz Game</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Back to Subjects</a></li>
+    </ul>
+  </nav>
+  
+  <div class="game-container">
+    <h1>Kids Quiz Game</h1>
+    <p id="subject-title"></p>
+    <!-- Level selection -->
+    <div id="level-selection">
+      <h3>Select Level:</h3>
+      <button class="level-select" data-level="Easy">Easy</button>
+      <button class="level-select" data-level="Medium">Medium</button>
+      <button class="level-select" data-level="Hard">Hard</button>
+    </div>
+    <!-- Quiz container -->
+    <div id="quiz-container"></div>
+  </div>
+  
+  <script src="quiz.js"></script>
+</body>
+</html>

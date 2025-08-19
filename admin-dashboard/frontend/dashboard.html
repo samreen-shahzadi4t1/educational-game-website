@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>Admin Panel</h2>
+            <ul>
+                <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="manage_games.html"><i class="fas fa-gamepad"></i> Manage Games</a></li>
+                <li><a href="manage_users.html"><i class="fas fa-users"></i> Manage Users</a></li>
+                <li><a href="leaderboard.html"><i class="fas fa-trophy"></i> Leaderboard</a></li>
+                <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="logout.html" class="logout"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <header>
+                <h1>Welcome, Admin!</h1>
+            </header>
+            
+            <section class="stats">
+                <div class="box">
+                    <i class="fas fa-users"></i>
+                    <h2>Total Users</h2>
+                    <p>120</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-gamepad"></i>
+                    <h2>Total Games</h2>
+                    <p>8</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-trophy"></i>
+                    <h2>Top Player</h2>
+                    <p>Ayesha (2500 Points)</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-user-plus"></i>
+                    <h2>Recent Signups</h2>
+                    <p>Ali, Sara, Hamza</p>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+
+    <!-- Sidebar Include -->
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="manage_users.html">Manage Users</a></li>
+            <li><a href="manage_games.html">Manage Games</a></li>
+            <li><a href="settings.html" class="active">Settings</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <h1 class="page-title">⚙ Settings</h1>
+
+        <!-- Profile Settings -->
+        <div class="settings-section">
+            <h2>Profile Settings</h2>
+            <label for="admin-name">Admin Name:</label>
+            <input type="text" id="admin-name" value="Admin">
+
+            <label for="admin-email">Email:</label>
+            <input type="email" id="admin-email" value="admin@example.com">
+
+            <label for="profile-pic">Profile Picture:</label>
+            <input type="file" id="profile-pic">
+
+            <button id="save-profile">Save Changes</button>
+        </div>
+
+        <!-- Change Password -->
+        <div class="settings-section">
+            <h2>Change Password</h2>
+            <label for="current-password">Current Password:</label>
+            <input type="password" id="current-password">
+
+            <label for="new-password">New Password:</label>
+            <input type="password" id="new-password">
+
+            <label for="confirm-password">Confirm New Password:</label>
+            <input type="password" id="confirm-password">
+
+            <button id="change-password">Change Password</button>
+        </div>
+
+        <!-- Notification Settings -->
+        <div class="settings-section">
+            <h2>Notification Settings</h2>
+            <label><input type="checkbox" id="email-notifications" checked> Email Notifications</label>
+            <label><input type="checkbox" id="system-notifications" checked> System Notifications</label>
+
+            <button id="save-notifications">Save Preferences</button>
+        </div>
+
+        <!-- Theme Settings -->
+        <div class="settings-section">
+            <h2>Theme Customization</h2>
+            <label for="theme-select">Select Theme:</label>
+            <select id="theme-select">
+                <option value="light">Light Mode</option>
+                <option value="dark">Dark Mode</option>
+            </select>
+
+            <button id="apply-theme">Apply Theme</button>
+        </div>
+
+    </div>
+
+    <script src="script setting.js"></script>
+</body>
+</html>

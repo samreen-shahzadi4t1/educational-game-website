@@ -1,0 +1,85 @@
+/* About Us Page Styles */
+body {
+    background-image: url("../images/background\ image.png"); /* Adjust path based on your folder structure */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Full screen height */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+/* Navbar Styles */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent background */
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.about-container {
+    text-align: center;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 30px;
+    color: #4CAF50;
+}
+
+.about-container p {
+    font-size: 18px;
+    margin: 10px 0;
+    line-height: 1.6;
+
+}
+.team-container {
+    display: flex;
+    align-items: center; /* Align items vertically */
+    gap: 20px; /* Space between images */
+    padding: 20px;
+    flex-wrap: wrap; /* If screen is small, wrap to next line */
+}
+
+.team-member {
+    text-align: center;
+    width: 30%; /* Each member takes 30% width */
+    min-width: 200px; /* Ensures images don’t shrink too much */
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .team-container {
+        flex-direction: column; /* On small screens, stack vertically */
+    }
+    .team-member {
+        width: 80%; /* Each member takes more space */
+    }
+}

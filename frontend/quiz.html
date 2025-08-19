@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids Quiz - Select Subject</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="game.html">Back to Games</a></li>
+    </ul>
+  </nav>
+  
+  <div class="game-container">
+    <h1>Welcome to the Kids Educational Quiz Game</h1>
+    <p>Select a subject to begin.</p>
+  </div>
+  
+  <section id="games">
+    <h2>Select a Quiz Subject</h2>
+    <div class="game-list">
+      <button class="quiz-start" data-subject="Math">Math Quiz (Counting)</button>
+      <button class="quiz-start" data-subject="Science">Science Quiz</button>
+      <button class="quiz-start" data-subject="GK">GK Quiz</button>
+      <button class="quiz-start" data-subject="English">English Quiz</button>
+      <button class="quiz-start" data-subject="Computer">Computer Quiz</button>
+      <button class="quiz-start" data-subject="Urdu">Urdu Quiz</button>
+      <button class="quiz-start" data-subject="Islamiyat">Islamiyat Quiz</button>
+    </div>
+  </section>
+  <script>
+    // When a subject button is clicked, redirect to quiz-game.html with the subject as a query parameter.
+    document.querySelectorAll(".quiz-start").forEach(button => {
+      button.addEventListener("click", () => {
+        const subject = button.dataset.subject;
+        window.location.href = "quiz-game.html?subject=" + encodeURIComponent(subject);
+      });
+    });
+  </script>
+</body>
+</html>

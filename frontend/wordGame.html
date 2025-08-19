@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Formation Game</title>
+  <link rel="stylesheet" href="wordGame.css" />
+  <style>
+    /* Optional inline style for background image */
+    body {
+      background: url('background image.png') no-repeat center center/cover;
+    }
+  </style>
+
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="game.html">game</a></li>
+      <li><a href="wordGame.html">Back to WordGame</a></li>
+    </ul>
+  </nav>
+  
+  <div class="game-container">
+    <h1>Word Formation Game</h1>
+    
+    <!-- Subject Selection Section -->
+    <div id="subject-selection">
+      <h3>Select Subject:</h3>
+      <button class="subject-select" data-subject="English">English</button>
+      <button class="subject-select" data-subject="Urdu">Urdu</button>
+    </div>
+    
+    <!-- Level Selection Section (initially hidden) -->
+    <div id="level-selection" style="display: none;">
+      <h3>Select Level:</h3>
+      <button class="level-select" data-level="Easy">Easy</button>
+      <button class="level-select" data-level="Medium">Medium</button>
+      <button class="level-select" data-level="Hard">Hard</button>
+    </div>
+    
+    <!-- Display for Subject Title -->
+    <p id="subject-title"></p>
+    
+    <!-- Hint Display -->
+    <p id="hint"></p>
+    
+    <!-- Letter Box: where randomized letters will appear -->
+    <div id="letter-box"></div>
+    
+    <!-- Formed Word Display -->
+    <div id="formed-word"></div>
+    
+    <!-- Timer Display -->
+    <div id="timer"></div>
+    
+    <!-- Action Buttons (initially hidden) -->
+    <button id="submit-btn" style="display: none;">Submit</button>
+    <button id="reset-btn" style="display: none;">Reset</button>
+    
+    <!-- Result Message Display -->
+    <div id="result"></div>
+  </div>
+  
+  <script src="wordGame.js"></script>
+</body>
+</html>

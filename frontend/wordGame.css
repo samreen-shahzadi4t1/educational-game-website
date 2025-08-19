@@ -1,0 +1,174 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  float: right;
+}
+
+.navbar li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+.navbar li a:hover {
+  background-color: #111;
+}
+
+/* Game Container */
+.game-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+/* Subject & Level Selection Sections */
+#subject-selection,
+#level-selection {
+  margin: 20px 0;
+}
+
+#subject-selection button,
+#level-selection button {
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#subject-selection button:hover,
+#level-selection button:hover {
+  background-color: #45a049;
+}
+
+/* Display for Subject Title and Hint */
+#subject-title {
+  font-size: 2em;
+  margin: 10px 0;
+}
+
+#hint {
+  font-size: 1.3em;
+  margin: 10px 0;
+}
+
+/* Letter Box */
+#letter-box {
+  border: 2px dashed #ccc;
+  padding: 10px;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  min-height: 100px;
+}
+
+/* Letter Tiles */
+.letter {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  font-size: 1.8em;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.letter.selected {
+  background-color: #28a745;
+}
+
+/* Formed Word Display */
+#formed-word {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* Timer Display */
+#timer {
+  font-size: 1.8em;
+  margin: 20px 0;
+}
+
+/* Action Buttons */
+#submit-btn,
+#reset-btn {
+  background-color: #2196F3;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+#submit-btn:hover,
+#reset-btn:hover {
+  background-color: #0b7dda;
+}
+
+/* Next Level Button */
+#next-level-btn {
+  background-color: #FF9800; /* Orange color */
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+#next-level-btn:hover {
+  background-color: #e68900;
+}
+
+/* Result Message */
+#result {
+  font-size: 1.8em;
+  margin-top: 20px;
+}
